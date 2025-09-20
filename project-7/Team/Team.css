@@ -1,0 +1,85 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Crimson Text', serif;
+    background: #000000; /* Black background */
+    color: #FFFFFF; /* White text */
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.05); /* Subtle transparency */
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+    font-family: 'Agbalumo', sans-serif;
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+}
+
+p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.team-member {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, background 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.team-member h2 {
+    font-family: 'Agbalumo', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.role {
+    font-size: 1.1rem;
+    color: #CCCCCC;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.contact {
+    font-size: 1rem;
+    color: #AAAAAA;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        margin: 20px;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2.5rem;
+    }
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}

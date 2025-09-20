@@ -1,0 +1,43 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: url('https://img.freepik.com/free-vector/sky-background-video-conferencing_23-2148623068.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+#weather-widget {
+  background: #e3f2fd;
+  color: #1565c0;
+  padding: 1em;
+  border-radius: 12px;
+  max-width: 220px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin: 1em 0;
+  font-family: Arial, sans-serif;
+  transition: background 0.5s ease;
+}
+
+/* Backgrounds for weather types */
+.rainy {
+  background: url('https://cdn.pixabay.com/animation/2023/06/25/21/55/21-55-38-961_512.gif') #4568dc no-repeat center center/cover;
+}
+
+.thunderstorm {
+  background: url('https://cdn.wallpapersafari.com/20/43/aGjyTi.gif') #2c3e50 no-repeat center center/cover;
+}
+
+.lightning {
+  background: url('https://assets.science.nasa.gov/content/dam/science/astro/universe/internal_resources/559/Lightning.gif') #1f3a93 no-repeat center center/cover;
+}
+
+#weather-widget h3 {
+  margin: 0 0 0.5em 0;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+#weather-widget p {
+  margin: 0.3em 0;
+}

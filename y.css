@@ -1,0 +1,189 @@
+body {
+  background: #1d1d1e; /* Purple base */
+  background-image: url('organic-rice-harvested-sunset-bali-s-beauty-generated-by-ai.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #F0FDF4; /* Light green text */
+  font-family: 'Crimson Text', serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  width: 100%;
+  padding: 1.5rem;
+  text-align: center;
+  background: rgba(18, 18, 18, 0.8); /* Semi-transparent purple header */
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-family: 'Agbalumo', sans-serif;
+  font-size: 1.2rem;
+  color: #DCFCE7; /* Bright green */
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #86EFAC; /* Lighter green on hover */
+}
+
+.small-card-container {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+  flex-wrap: wrap;
+}
+
+.small-card {
+  background: rgba(255, 255, 255, 0.15); /* Transparent white */
+  border: 2px solid #86EFAC; /* Green border */
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  font-size: 1.2rem;
+  color: #DCFCE7;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.small-card:hover {
+  transform: scale(1.1);
+  background: rgba(134, 239, 172, 0.3); /* Lighter green on hover */
+}
+
+h1 {
+  font-family: 'Agbalumo', sans-serif;
+  font-weight: 500;
+  color: #DCFCE7;
+  font-size: 3.5rem;
+  margin: 2rem 0 1rem;
+  text-align: center;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.description {
+  font-size: 4.3px;
+  text-align: center;
+  max-width: 700px;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  padding: 0 1rem;
+  color: #E0E7FF; /* Slightly lighter text */
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.long-card {
+  background: rgba(255, 255, 255, 0.15); /* Transparent white */
+  border: 2px solid #86EFAC; /* Green border */
+  border-radius: 20px;
+  padding: 2rem 3rem;
+  font-size: 1.8rem;
+  color: #DCFCE7;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  min-width: 300px;
+  text-align: center;
+  flex: 1;
+}
+
+.long-card:hover {
+  transform: scale(1.05);
+  background: rgba(134, 239, 172, 0.3); /* Lighter green on hover */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.horizontal-box {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid #86EFAC;
+  border-radius: 20px;
+  padding: 1.5rem 2.5rem;
+  width: 85%;
+  max-width: 1200px;
+  text-align: center;
+  margin: 2rem 0 3rem;
+  color: #E0E7FF;
+  font-size: 1.4rem;
+  transition: all 0.3s ease;
+}
+
+.horizontal-box:hover {
+  background: rgba(134, 239, 172, 0.2);
+}
+
+@media (max-width: 1024px) {
+  .long-card {
+    min-width: 250px;
+    font-size: 1.6rem;
+  }
+  .horizontal-box {
+    width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5rem;
+    margin: 1.5rem 0 1rem;
+  }
+  .description {
+    font-size: 1.1rem;
+    padding: 0 0.5rem;
+  }
+  .long-card {
+    font-size: 1.4rem;
+    padding: 1.5rem 2rem;
+    min-width: 200px;
+  }
+  .card-container {
+    gap: 1.5rem;
+  }
+  .horizontal-box {
+    width: 90%;
+    padding: 1rem 1.5rem;
+    font-size: 1.2rem;
+  }
+  .small-card {
+    font-size: 1rem;
+    padding: 0.8rem 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .small-card-container {
+    gap: 1rem;
+  }
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .long-card {
+    width: 80%;
+    margin-bottom: 1rem;
+  }
+}

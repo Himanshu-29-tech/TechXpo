@@ -1,0 +1,29 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Irrigation Tracker - FarmAid</title>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=Agbalumo&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tracker-styles.css"> 
+  
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Irrigation Tracker</h1>
+    <p>Log your watering and get smart reminders to save water!</p>
+  </header>
+  <main>
+    <form id="irrigation-form">
+      <input type="date" id="log-date" required placeholder="Date">
+      <input type="text" id="notes" required placeholder="Notes (e.g., Rice field, 20L)">
+      <button type="submit">Log Irrigation</button>
+    </form>
+    <ul id="logs-list"></ul>
+    <div id="reminders"></div>
+  </main>
+  <script src="tracker-script.js"></script>
+</body>
+</html>

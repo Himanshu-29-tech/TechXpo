@@ -1,0 +1,109 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: url('https://media.istockphoto.com/id/1434192305/photo/3d-illustration-of-field-path-online-farming-advertisement-creative-farming-concept-wheat.jpg?s=1024x1024&w=is&k=20&c=SjEWGf91F9VX3VxMgdEqnOHEq3ckXCBLxr7NXY2mVCY=') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+.container {
+    background: linear-gradient(135deg, rgba(100, 72, 235, 0.7), rgba(134, 239, 172, 0.4));
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    border: 2px solid #86EFAC;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Agbalumo', sans-serif;
+    font-size: 2.5rem;
+    color: #DCFCE7;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-size: 1.1rem;
+    color: #E0E7FF;
+}
+
+input, button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input {
+    background: rgba(255, 255, 255, 0.2);
+    color: #F0FDF4;
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(134, 239, 172, 0.5);
+    background: rgba(255, 255, 255, 0.3);
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+.solution-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    border-left: 4px solid #86EFAC;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    color: #DCFCE7;
+    text-align: center;
+    min-height: 50px;
+    transition: transform 0.3s ease;
+}
+
+.solution-box:hover {
+    transform: translateY(-5px);
+    background-color: rgba(134, 239, 172, 0.3);
+}
+
+@media (max-width: 768px) {
+    .container {
+        margin: 20px;
+        padding: 15px;
+        max-width: 90%;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    input, button {
+        padding: 10px;
+    }
+}

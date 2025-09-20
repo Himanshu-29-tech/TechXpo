@@ -1,0 +1,28 @@
+ body {
+  background: #0d0d0d;
+  background-image: url('organic-rice-harvested-sunset-bali-s-beauty-generated-by-ai.jpg'); 
+  background-size:cover;height: 800;width: 600;
+  background-position:center; 
+  background-repeat: no-repeat; 
+  color: #F0FDF4;
+  font-family: 'Crimson Text', serif;
+}
+h1 {
+  font-family: 'Agbalumo', sans-serif;
+  font-weight: 500;
+  color: #DCFCE7;
+}
+
+h2, h3, h4 {
+  font-family: 'Agbalumo', sans-serif;
+  font-weight: 600;
+  color: #DCFCE7;
+}
+
+.faded-card {
+  background: #ffffff;
+  opacity: 0.5;
+  padding: 20px;
+  border-radius: 16px;
+  
+}

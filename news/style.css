@@ -1,0 +1,44 @@
+body,html{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('https://mir-s3-cdn-cf.behance.net/project_modules/fs/9043266659287.5635057366cea.jpg');
+    color: rgb(0, 0, 0);
+
+}
+
+#news-sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 320px;
+    height: 100vh;
+    overflow-y: auto;
+    background-color: #f9f9f9;
+    border-left: 1px solid #ccc;
+    padding: 15px;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.1);
+}
+
+#news-sidebar h2 {
+    margin-top: 0;
+    font-size: 22px;
+    text-align: center;
+}
+
+.news-item {
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.news-item a {
+    text-decoration: none;
+    color: #2a5db0;
+    font-weight: bold;
+}
+
+.news-item p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #555;
+}

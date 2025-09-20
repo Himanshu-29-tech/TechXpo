@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e0f7fa;
+    margin: 0;
+    padding: 20px;
+    background: url('https://plus.unsplash.com/premium_photo-1661962692059-55d5a4319814?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8YWdyaWN1bHR1cmV8ZW58MHx8MHx8fDA%3D') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #0097a7;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #00796b;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="date"],
+input[type="number"],
+input[type="text"] {
+    padding: 8px;
+    font-size: 1em;
+    border: 2px solid #00796b;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #00796b;
+    border: none;
+    color: white;
+    font-size: 1.1em;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #004d40;
+}
+
+#irrigation-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+#irrigation-list li {
+    background: #b2dfdb;
+    border-radius: 4px;
+    margin: 8px 0;
+    padding: 12px 15px;
+    font-size: 1em;
+    color: #004d40;
+}
